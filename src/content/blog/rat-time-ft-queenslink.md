@@ -1,8 +1,10 @@
 ---
 layout: blog
-title: Rat Time ft. Queenslink
-description: In which I talk about rats and the Queenslink (unrelated to each other)
-pubDate: 2026-12-08T22:54:00.000-05:00
+title: Could I interest you in some rats?
+description: There often comes a time in a person’s lives when they might
+  suddenly take up an interest in rats. In this chapter of my exciting life, I
+  read a book about rats and then go to a rat lecture
+pubDate: 2026-12-09T22:52:00.000-05:00
 heroImage: /images/blog/rat-lecture-image.webp
 ---
 ## Rats
