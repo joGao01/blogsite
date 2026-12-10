@@ -27,8 +27,24 @@ Throughout the book, he interpolates his own observations with rat facts and res
 
 \[fun excerpt or quote]
 
-It’s not for everyone. The writing demands a lot of the reader: interest in rats, interest in NYC places, people, and history surrounding rats, and also interest in the author’s mundane thoughts and inner narration about everything. 
+It’s not for everyone. The writing demands a lot of the reader: interest in rats, interest in the places, people, and history surrounding rats in NYC, and also interest in the author’s mundane thoughts and inner narration about everything. 
 
 My friend who had lent me the book had actually dropped it because he simply didn’t care for the author. However, I enjoyed the verbose narration for the most part, and by the end of the book, I had developed a parasocial kinship with this man. 
 
 Mr. Robert Sullivan, I have grown quite fond of you.
+
+
+
+I was nearing the conclusion of the rat book at the beginning of October when my friend received a well-timed Instagram ad. The Broadway Comedy Club was hosting a lecture on NYC rats at the end of the month.
+
+![](/images/blog/f05b4239-7902-4333-b942-08dfaee2fda9.webp)
+
+A rat lecture? Say less. I was already interested. 
+
+When I found out the talk was being given by none other than Dr. Bobby Corrigan, I knew I had to go. Dr. Corrigan was one of the leading rat experts that Mr. Sullivan had sought out in his quest to understand NYC rats. In fact, Mr. Sullivan had traveled all the way to Chicago just to hear him speak at a Rodent Management Summit.
+
+And here he would be, giving a lecture a 20-minute walk away from my workplace. 
+
+![](/images/blog/screenshot_20261008-100403.webp "I had to buy Early Rat tickets because I missed the pay-what-you-want-tier")
+
+On the day of the event, my friend and I arrived at the Broadway Comedy Club, ready to be lectured. The host announced that the show was sold out. As my friend and I were waiting for the show to start, we saw two women trickle in wearing rat costumes. Rat interest is well and alive in NYC
