@@ -25,9 +25,7 @@ He eagerly lent me the book, since it meant he would have one less item to pack 
 
 Mr. Sullivan is an investigative writer who, as far as I could tell, had no specific background that would’ve logically led to the undertaking of such a project. At various points in the book, he reassures the reader that he is normal about rats, and is “naturally no rat-alley observer, no rat-secluded soul.” However, the fact that he has penned an entire 250-page book on the subject raises some doubts for me.
 
-Throughout the book, he interpolates his own observations with rat facts and research from rat scientists, snippets of the history of the city’s fight against rats, and the history of people enjoying \[rat fights](https://www.atlasobscura.com/places/harry-jenning-s-rat-pit-of-the-five-points) as cheap entertainment, among other things.
-
-\[fun excerpt or quote]
+Throughout the book, he interpolates his own observations with rat facts and research from rat scientists, snippets of the history of the city’s fight against rats, and the history of people enjoying [rat fights](https://www.atlasobscura.com/places/harry-jenning-s-rat-pit-of-the-five-points) as cheap entertainment, among other things.
 
 It’s not for everyone. The writing demands a lot of the reader: interest in rats, interest in the places, people, and history surrounding rats in NYC, and also interest in the author’s mundane thoughts and inner narration about everything. 
 
