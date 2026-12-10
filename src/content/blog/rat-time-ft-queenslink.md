@@ -67,4 +67,5 @@ He bestowed upon us some fairly standard information about rats, like how they l
 
 Dr. Corrigan is a true #RatFreak. 
 
-He concluded the lecture by giving a shout-out to the rats, who helped him pay for every mortgage, every vacation, and every car payment. “My career has been great,” he joked.
+![](/images/blog/img_0976.webp "Real quote from the lecture btw") 
+
