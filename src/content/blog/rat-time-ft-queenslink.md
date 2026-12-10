@@ -41,7 +41,7 @@ Nice.
 
 I was nearing the conclusion of the rat book at the beginning of October when my friend received a well-timed Instagram ad. The Broadway Comedy Club was hosting a lecture on NYC rats at the end of the month.
 
-![](/images/blog/f05b4239-7902-4333-b942-08dfaee2fda9.webp)
+![](/images/blog/f05b4239-7902-4333-b942-08dfaee2fda9.webp "I would later come to learn that his taxidermied specimen would also be at the lecture.")
 
 A rat lecture? Say less. I was already interested. 
 
@@ -57,7 +57,7 @@ While Mr. Robert Sullivan vehemently denied being a “rat-secluded soul”, Dr.
 
 He carried with him a taxidermied rat that he would occasionally use as a pointer during the lecture.
 
-\[picture]
+![](/images/blog/rat-floppy-tail.webp "He was using it as a pointer here, but the tail was kinda flopping over.")
 
 As expected of a man who has been inducted into the Pest Management Hall of Fame, Dr. Corrigan has a very pragmatic view on pest management. Rat infestations are the result of a trash problem, and poisons and traps are all things that work downstream of the root cause. These are things that I wished my dad understood about our own recurring roach problem.
 
