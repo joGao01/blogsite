@@ -33,7 +33,11 @@ My friend who had lent me the book had actually dropped it because he simply did
 
 Mr. Robert Sullivan, I have grown quite fond of you.
 
+To top it off, I visited Eden’s Alley myself on a dreary Friday morning. I took a brisk stroll through it, noting that despite the lack of trash or rats, there was still a conspicuous alley stench in the air. 
 
+![Picture looking into the other end of Eden's Alley, Ryder's Alley. The alley is lined with parked police vehicles.](/images/blog/alleyway.webp "View into the alley, where the scaffolding made it look scarier than it actually was")
+
+Nice.
 
 I was nearing the conclusion of the rat book at the beginning of October when my friend received a well-timed Instagram ad. The Broadway Comedy Club was hosting a lecture on NYC rats at the end of the month.
 
