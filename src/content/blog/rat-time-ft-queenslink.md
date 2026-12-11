@@ -69,5 +69,5 @@ Dr. Corrigan is a true #RatFreak.
 
 - - -
 
-[^1] Robert Sullivan, Rats: Observations on the History and Habitat of the City's Most Unwanted Inhabitants (New York: Bloomsbury, 2004), 96.
-[^2] I understand that trash is not the only factor for roaches, but c'mon.
+[^1]: Robert Sullivan, Rats: Observations on the History and Habitat of the City's Most Unwanted Inhabitants (New York: Bloomsbury, 2004), 96.
+[^2]: I understand that trash is not the only factor for roaches, but c'mon.
