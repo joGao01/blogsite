@@ -7,8 +7,6 @@ description: There often comes a time in a person’s lives when they might
 pubDate: 2026-12-09T22:52:00.000-05:00
 heroImage: /images/blog/rat-lecture-image.webp
 ---
-## Rats
-
 There often comes a time in a person’s lives when they might suddenly take up an interest in rats.
 
 For me, it started at my friend’s apartment, where he thankfully did not have rats. I was there to help him pack for his move and jokingly asked him to recommend me a book from his never-ending piles of stuff.
