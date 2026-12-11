@@ -59,7 +59,7 @@ He carried with him a taxidermied rat that he would occasionally use as a pointe
 
 ![](/images/blog/rat-floppy-tail.webp "He was using it as a pointer here, but the tail was kinda flopping over. And my picture is bad.")
 
-Having been inducted into the [Pest Management Hall of Fame](https://www.pmphalloffame.net/inductees/#view-2008), Dr. Corrigan has a very pragmatic view on controlling rats. Rat infestations are the result of a trash problem, and poisons and traps are all things that work downstream of the root cause, but do not address the actual problem. These are things that I wished my dad understood about our own recurring roach problem.
+Having been inducted into the [Pest Management Hall of Fame](https://www.pmphalloffame.net/inductees/#view-2008), Dr. Corrigan has a very pragmatic view on controlling rats. Rat infestations are the result of a trash problem, and poisons and traps are all things that work downstream of the root cause, but do not address the actual problem. These are things that I wished my dad understood about our own recurring roach problem.[^2]
 
 He bestowed upon us some fairly standard information about rats, like how they love eating mayonnaise and dog shit for the nutrients. And then he also shared some more personal anecdotes about how he ditched after-work plans with friends in order to track a rat through the city. Or how a rat bit him while he was inspecting sewers because he accidentally grabbed a rat instead of the next rung of the ladder on the way back up.
 
@@ -67,4 +67,6 @@ Dr. Corrigan is a true #RatFreak.
 
 ![](/images/blog/img_0976.webp "Real quote from the lecture btw") 
 
+---
 [^1] Robert Sullivan, Rats: Observations on the History and Habitat of the City's Most Unwanted Inhabitants (New York: Bloomsbury, 2004), 96.
+[^2] I understand that trash is not the only factor for roaches, but c'mon.
