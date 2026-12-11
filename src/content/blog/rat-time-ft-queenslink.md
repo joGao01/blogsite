@@ -19,13 +19,13 @@ He considered the options for a moment before picking one out for me. And I don�
 
 He eagerly lent me the book, since it meant he would have one less item to pack away. 
 
-*Rats: Observations on the History & Habitat of the City’s Most Unwanted Inhabitants* by Robert Sullivan explores the time in the author’s own life when he took up an interest in rats, and spent a whole year observing them in Eden’s Alley in the Financial District of Lower Manhattan. 
+[*Rats: Observations on the History & Habitat of the City’s Most Unwanted Inhabitants* by Robert Sullivan](https://www.goodreads.com/book/show/9824.Rats) explores the time in the author’s own life when he took up an interest in rats, and spent a whole year observing them in Eden’s Alley in the Financial District of Lower Manhattan. 
 
 ![picture of the street sign for Eden's Alley in lower manhattan](/images/blog/eden-s-alley.webp "I visited the scene of Mr. Sullivan's ratting myself")
 
 Mr. Sullivan is an investigative writer who, as far as I could tell, had no specific background that would have logically led to the undertaking of such a project. At various points in the book, he reassures the reader that he is normal about rats, and is “naturally no rat-alley observer, no rat-secluded soul.” However, the fact that he has penned an entire 250-page book on the subject might raise doubts in the minds of some.
 
-Throughout the book, he interpolates his own observations with rat research from scientists, snippets of the history of the city’s fight against rats, and the history of people enjoying _[rat fights](https://www.atlasobscura.com/places/harry-jenning-s-rat-pit-of-the-five-points)_ as cheap entertainment, among other things.
+Throughout the book, he interpolates his own observations with rat research from scientists, snippets of the history of the city’s fight against rats, and the history of people enjoying [_rat fights_](https://www.atlasobscura.com/places/harry-jenning-s-rat-pit-of-the-five-points) as cheap entertainment, among other things.
 
 Granted, the book is not for everyone. The writing demands a lot of the reader: interest in rats, interest in the people, places, and history surrounding rats in NYC, and also interest in the author’s own mundane thoughts and inner narration about everything. 
 
