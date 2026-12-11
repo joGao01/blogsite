@@ -25,3 +25,6 @@ pnpm-debug.log*
 
 # references
 reference/
+
+email-output/
+scripts/
