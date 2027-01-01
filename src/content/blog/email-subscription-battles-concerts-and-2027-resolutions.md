@@ -93,6 +93,6 @@ I’m half-joking because I frankly have no idea how to do this. A more reasonab
 
 This is ranked dead last because I don't remember the last time I saw a cow. A different friend planted this idea in my mind, and as a 2027 pipe dream, I would like to bring it to fruition in the coming year. A somewhat-related life goal of mine is to go to a state fair, so maybe we can make both of these things happen in one go. Surely state fairs have cows…
 
-\## Happy 2027 everyone
+## Happy 2027 everyone!
 
-\[ikea photo]
+![](/images/blog/goa-ea3e.webp "Trying out the mysterious kid's egg chair at Ikea")
