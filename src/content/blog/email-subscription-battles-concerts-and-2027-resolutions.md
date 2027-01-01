@@ -18,7 +18,7 @@ I use [Kit](https://kit.com/) (fka ConvertKit), which is one of the options freq
 
 However, the caveat with Kit and similar services is that you’re expected to have your own custom domain. Let me explain why: 
 1. Any email provider worth their salt enforces [DMARC](https://dmarc.org/wiki/FAQ#Why_is_DMARC_important.3F) checks, a security protocol that exists to prevent bad actors from spoofing email domains. 
-2. Emails sent via email marketing platforms like Kit from domains that aren’t DMARC verified, including freemium emails like gmail and yahoo, will get sent to spam by your email provider. 
+2. Emails sent via email marketing platforms like Kit from domains that aren’t DMARC verified, including freemium emails like Gmail and Yahoo, will get sent to spam by your email provider. 
 3. In order to have a domain that is DMARC verified, you need your own domain.
 
 [Buttondown](https://buttondown.com/blog/sending-email-address), a similar email newsletter service, does not require DMARC verification through a custom domain. They allow users to send newsletters through Buttondown’s own domain, buttondown.email, which is already DMARC verified. The tradeoff is that the free tier only supports up to 100 subscribers before you have to start giving them $90 a year.
@@ -60,7 +60,7 @@ I’ve been trying to convince my friends to do this with me for years but for s
 
 I’m turning 28 next year, and 28 is a little too old to have never had Taco Bell. The caveat with Taco Bell is that you can’t just walk in for a work lunch. The vibes simply aren’t right, so I must also cook up the correct conditions under which to have Taco Bell. 
 
-### Acquire a sewing machine
+### Acquire a Sewing machine
 
 Learning to sew is a somewhat tall order for a person with hobby commitment issues like me, so I figured I would set the goal lower and aim to get a sewing machine first, and then we would go from there.
 
