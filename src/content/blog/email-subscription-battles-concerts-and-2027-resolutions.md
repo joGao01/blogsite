@@ -4,7 +4,7 @@ title: Email Subscription Battles, Concerts, and 2027 Resolutions
 description: "In which I complain about my difficulties setting up email
   subscription for my blog and my experiences with Terminal 5. Also: 2027
   resolutions "
-pubDate: 2026-12-31T21:37:00.000-05:00
+pubDate: 2026-12-31T22:37:00.000-05:00
 heroImage: /images/blog/pxl_20261216_232748887~2.webp
 ---
 ## Setting Up Email Subscription for my Blog
