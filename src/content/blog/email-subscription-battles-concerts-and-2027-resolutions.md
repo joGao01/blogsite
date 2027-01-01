@@ -5,6 +5,8 @@ description: "In which I complain about my difficulties setting up email
   subscription for my blog and my experiences with Terminal 5. Also: 2027
   resolutions "
 pubDate: 2026-12-31T22:54:00.000-05:00
+tags:
+  - Life
 heroImage: /images/blog/pxl_20261216_232748887~2.webp
 ---
 ## Setting Up Email Subscription for my Blog
