@@ -38,6 +38,36 @@ This [Paste article](https://www.pastemagazine.com/music/terminal-5/5-reasons-wh
 
 > While many other venues, especially ones of that size, have floors that slope downward toward the stage, Terminal 5’s GA section is completely flat, making for minimal visibility, especially if, like yours truly, you’re on the shorter side. You could always try your luck on one of the balconies, but unless you’re at the very front up against the railing, your view is likely to be just as obstructed. 
 
-I was there for Ten’s album showcase on 11/10/2026 and again for XLOV’s North America tour on 12/05/2026. Indeed the sightlines were as bad as everyone reports, and it becomes evidently clear that the venue designers did not think that the audience might want to see the performer on stage. Short people like me are shit out of luck. 
+I was there for [Ten’s](https://open.spotify.com/artist/3Q5Qep7ytrjVleNnMnntgQ) album showcase on 11/10/2026 and again for [XLOV’s](https://open.spotify.com/artist/2b8aDRZFgUGWiUGchpWsyC) North America tour on 12/05/2026. Indeed the sightlines were as bad as everyone reports, and it becomes evidently clear that the venue designers did not think that the audience might want to see the performer on stage. Short people like me are shit out of luck. 
 
 The sound system also leaves something to be desired. As I was listening to XLOV perform one of their slower, emotional ballad [songs](https://www.youtube.com/watch?v=YcRWLt7AZOQ), I could feel the bassline in my bones, which didn’t seem like the intended experience for the song.
+
+That said, Ten and XLOV were both really great and seem to have had a good time performing there. However, Terminal 5 is poorly designed for live performances. K-pop tour organizers need to stop booking it for performance-heavy acts. Let it be a nightclub or a rave venue and stop torturing K-pop fans with it. 
+
+The third concert I went to was the Oneus concert at Palladium Times Square. I bought a $48 ticket physically at the box office two hours before the concert to avoid Ticketmaster fees. The worst seat in Palladium Times Square is better than the average view at Terminal 5. 
+
+## Looking Forward: 2027 Resolutions, in Order of Achievability
+
+### Learn to bake a second type of cookie
+
+With much dismay to one of my friends in particular, I can only bake one type of cookie right now, and it’s this sick [decaf espresso dark chocolate chip](https://bromabakery.com/espresso-chocolate-chip-cookies/). (The recipe isn't decaf but I use decaf instant espresso.) I’m the one-trick pony of homemade cookies, and I’m hoping to change that this year
+
+### Go to an Olive Garden
+
+I’ve been trying to convince my friends to do this with me for years but for some reason, the promise of unlimited breadsticks and mediocre Italian food doesn’t really compel people. I will be trying again in 2027.
+
+### Try Taco Bell
+
+I’m turning 28 next year, and 28 is a little too old to have never had Taco Bell. The caveat with Taco Bell is that you can’t just walk in for a work lunch. The vibes simply aren’t right, so I must also cook up the correct conditions under which to have Taco Bell. 
+
+### Acquire a sewing machine
+
+Learning to sew is a somewhat tall order for a person with hobby commitment issues like me, so I figured I would set the goal lower and aim to get a sewing machine first, and then we would go from there.
+
+### Infiltrate the NYC Fine Arts Scene
+
+I’m half-joking because I frankly have no idea how to do this. A more reasonable goal is to start taking art classes and going to figure drawing sessions at some of the more fine-arts-adjacent institutions that the city has to offer.
+
+### Milk a cow
+
+This is ranked dead last because I don't remember the last time I saw a cow. A different friend planted this idea in my mind, and as a 2027 pipe dream, I would like to bring it to fruition in the coming year. A somewhat-related life goal of mine is to go to a state fair, so maybe we can make both of these things happen in one go. Surely state fairs have cows…
