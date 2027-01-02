@@ -1,13 +1,14 @@
 ---
 import type { CollectionEntry } from "astro:content";
 import FormattedDate from "../components/FormattedDate.astro";
+import FormattedTags from "../components/FormattedTags.astro";
 import BaseLayout from "./BaseLayout.astro";
 import closeButton from "../assets/close-white.svg";
 import avatar from "../assets/avatar.svg";
 import { BLOG_TITLE } from "../consts";
 import { Image } from "astro:assets";
 type Props = CollectionEntry<"blog">["data"];
-const { title, description, pubDate, updatedDate } = Astro.props;
+const { title, description, pubDate, tags, updatedDate } = Astro.props;
 ---
 
 <script>
@@ -55,7 +56,10 @@ const { title, description, pubDate, updatedDate } = Astro.props;
 					<Image src={avatar} alt=""></Image>
 					<span>From: Jo<br />To: You</span>
 				</span>
-				<FormattedDate date={pubDate} />
+				<span class="date-meta">
+					<FormattedDate date={pubDate} />
+					<FormattedTags tags={tags} align="right"/>
+				</span>
 			</div>{
 				updatedDate && (
 					<p>

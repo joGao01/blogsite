@@ -3,6 +3,8 @@ layout: blog
 title: Everyone goes to Japan Eventually
 description: Reflections on being in Japan while unemployed and in my mid-twenties
 pubDate: 2026-06-09T04:46:00.000-04:00
+tags:
+  - Travel
 heroImage: /images/blog/sakura.webp
 ---
 Almost every twenty-something year old in an uncertain and/or transitive state of their life makes an eventual pilgrimage to Japan. And it turns out I am no outlier.

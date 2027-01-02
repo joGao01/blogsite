@@ -4,6 +4,8 @@ title: Watercolor, Hinge, Baking, and Other Pursuits in Unemployment
 description: A bunch of things I figured I might as well do since I have the
   time, and the time will pass anyway
 pubDate: 2026-06-30T15:46:00.000-04:00
+tags:
+  - Life
 heroImage: /images/blog/toji-watercolor.webp
 ---
 ## Giving Watercolor Another Go

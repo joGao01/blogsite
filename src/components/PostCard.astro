@@ -1,14 +1,16 @@
 ---
 import { Image } from 'astro:assets';
 import FormattedDate from "./FormattedDate.astro";
+import FormattedTags from './FormattedTags.astro';
 interface Props {
 	image?: string;
 	title: string;
 	description: string;
+	tags: string[];
 	pubDate: Date;
 	href: string;
 }
-const { image, title, description, pubDate, href } = Astro.props;
+const { image, title, description, tags, pubDate, href } = Astro.props;
 ---
 
 <article class="post-card">
@@ -24,9 +26,10 @@ const { image, title, description, pubDate, href } = Astro.props;
 	<div class="post-card-body">
 		<h2><a href={href}>{title}</a></h2>
 		<p>{description}</p>
-		<FormattedDate
-			date={pubDate}
-		/>
+		<div class="post-card-footer">
+			<FormattedTags tags={tags}/>
+			<FormattedDate date={pubDate}/>
+		</div>
 	</div>
 </article>
 <script>
@@ -93,6 +96,12 @@ const { image, title, description, pubDate, href } = Astro.props;
 		display: flex;
 		flex: 1;
 		flex-direction: column;
+	}
+	.post-card-body .post-card-footer {
+		display: flex;
+		flex-direction: row;
+		margin-top: auto;
+		justify-content: space-between;
 	}
 	.image-link {
 		position: relative;

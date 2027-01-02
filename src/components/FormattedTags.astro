@@ -1,0 +1,35 @@
+---
+import tagIcon from '../assets/tag.svg';
+interface Props {
+	tags: string[];
+	align?: string;
+}
+
+const { tags, align = "left" } = Astro.props;
+---
+
+<div class="tag-container" style=`justify-content:${align == "right" ? "flex-end" : "flex-start"}`>
+	{
+		tags && tags.map((tag) => (
+			<div class={tag}>{tag}</div>
+		))
+	}
+</div>
+
+<style>
+	.tag-container {
+		display: flex;
+		flex-direction: row;
+		gap: 5px;
+	}
+	.tag-container div {
+		padding: 0 5px;
+		border-radius: 10px;
+	}
+	div .Life {
+		background-color: #beebde;
+	}
+	div .Travel {
+		background-color: #dac2ed;
+	}
+</style>

@@ -5,6 +5,8 @@ description: I entered my Unemployment Era at the end of January when Amazon
   abruptly laid me off. Notes on that and some other things I have been doing
   since then.
 pubDate: 2026-03-15T10:01:00.000-04:00
+tags:
+  - Life
 heroImage: /images/blog/pxl_20260315_164222149~3.jpg
 ---
 ## Unemployment

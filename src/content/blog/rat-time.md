@@ -5,6 +5,8 @@ description: There often comes a time in a person’s lives when they might
   suddenly take up an interest in rats. In this chapter of my exciting life, I
   read a book about rats and then go to a rat lecture
 pubDate: 2026-12-09T22:52:00.000-05:00
+tags:
+  - Life
 heroImage: /images/blog/rat-lecture-image.webp
 ---
 There often comes a time in a person’s lives when they might suddenly take up an interest in rats.

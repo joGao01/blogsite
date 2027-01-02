@@ -4,6 +4,8 @@ title: June Was About Potatoes, Mostly
 description: On making a potato-shaped cake with no cake-baking experience to
   speak of in 90 degree weather
 pubDate: 2026-08-03T15:46:00.000-04:00
+tags:
+  - Life
 heroImage: /images/blog/20260606_152946.webp
 ---
 ## Potato Cake Saga

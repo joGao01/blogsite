@@ -3,6 +3,8 @@ layout: blog
 title: "July 2026: LARPing for the World Cup"
 description: It is possible to enjoy the World Cup even if you don't care about soccer
 pubDate: 2026-09-18T22:34:00.000-04:00
+tags:
+  - Life
 heroImage: /images/blog/img_20260918_175103_617.webp
 ---
 Before July, I had never watched a game of soccer. On July 15, I had two dollars on Argentina in the World Cup final.

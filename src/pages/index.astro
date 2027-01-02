@@ -21,6 +21,7 @@ const totalPages = Math.ceil(allPosts.length / POSTS_PER_PAGE);
 							image={post.data.heroImage}
 							title={post.data.title}
 							description={post.data.description}
+							tags={post.data.tags}
 							pubDate={post.data.pubDate}
 							href={`/blog/${post.id}`}
 						/>

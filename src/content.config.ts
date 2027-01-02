@@ -12,6 +12,7 @@ const blog = defineCollection({
 			description: z.string(),
 			// Transform string to Date object
 			pubDate: z.coerce.date(),
+			tags: z.array(z.string()).default([]),
 			updatedDate: z.coerce.date().optional(),
 			// loads images directly from public/images dir
 			heroImage: z.string().regex(/^\/images\/blog\//).optional(),

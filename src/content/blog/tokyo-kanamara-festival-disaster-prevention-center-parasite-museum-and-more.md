@@ -4,6 +4,8 @@ title: Tokyo (Kanamara Festival, Disaster Prevention Center, Parasite Museum,
   and More)
 description: Notable Excursions during my week in Tokyo, Japan (4/4/2026-4/10/2026)
 pubDate: 2026-04-14T02:30:00.000-04:00
+tags:
+  - Travel
 heroImage: /images/blog/mtfuji.jpg
 ---
 ## Accommodation

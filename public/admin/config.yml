@@ -23,6 +23,6 @@ collections:
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Description", name: "description", widget: "string" }
       - { label: "Publish Date", name: "pubDate", widget: "datetime", picker_utc: true }
-      - { label: "Tags", name: "tags", widget: "select", multiple: true, options: ["Life", "Book"], default: ["Life"] }
+      - { label: "Tags", name: "tags", widget: "select", multiple: true, options: ["Life", "Travel", "Book"], default: ["Life"] }
       - { label: "Featured Image", name: "heroImage", widget: "image" }
       - { label: "Body", name: "body", widget: "markdown" }
